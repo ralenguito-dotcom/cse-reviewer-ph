@@ -1,0 +1,19 @@
+/* Summo Design Tokens ported from app-template */
+:root {
+  --bg: #eef1ee;
+  --card: #fbfcfb;
+  --ink: #14201c;
+  --muted: #6b7a74;
+  --line: #e1e6e2;
+  --bar: #15231e;          /* dark pill bar */
+  --accent: #10a06d;       /* sliding pill, primary buttons */
+  --accent-ink: #ffffff;
+  --accent-soft: #d8f1e6;    /* chips, drop targets, selected rows */
+  --accent-strong: #0b6b48;  /* accent-coloured text on light backgrounds */
+  --accent-tint: #f2f8f5;
+  --radius: 18px;
+  --shadow: 0 1px 2px rgba(20, 32, 28, .05), 0 8px 24px rgba(20, 32, 28, .06);
+  font-family: "Outfit Variable", system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}

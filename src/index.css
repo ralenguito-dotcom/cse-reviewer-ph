@@ -1,0 +1,135 @@
+@import "tailwindcss";
+@import "@fontsource-variable/outfit";
+@import "./theme.css";
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Outfit Variable", system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.safe-top {
+  padding-top: max(env(safe-area-inset-top, 12px), 12px);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom, 12px), 12px);
+}
+
+/* Summo Surface & Typography Utilities */
+.summo-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--line);
+}
+
+.summo-title {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+  color: var(--ink);
+}
+
+.summo-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 2px;
+}
+
+.summo-tile {
+  padding: 14px 16px;
+}
+
+.summo-tile-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.summo-tile-value {
+  font-size: 26px;
+  font-weight: 600;
+  margin-top: 4px;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.summo-tile-foot {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+.t-green { background: #d9f0e4; border-color: #bfe4d1; }
+.t-blue { background: #dbe8f7; border-color: #c1d8f1; }
+.t-amber { background: #f6ead0; border-color: #ead7ad; }
+.t-rose { background: #f6dede; border-color: #ecc4c4; }
+
+.summo-pillbar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  width: 100%;
+  align-items: center;
+  gap: 2px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--bar);
+  box-shadow: 0 10px 28px rgba(20, 32, 28, 0.22);
+}
+
+.summo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: transform 0.14s ease, filter 0.18s ease, background 0.18s ease;
+}
+
+.summo-btn:active {
+  transform: scale(0.97);
+}
+
+.summo-btn-solid {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.summo-btn-dark {
+  background: var(--bar);
+  color: #ffffff;
+}
+
+.summo-btn-ghost {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+/* Subtle scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 32, 28, 0.16);
+  border-radius: 9999px;
+}
